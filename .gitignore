@@ -1,0 +1,96 @@
+# Environment Variables
+.env
+.env.local
+.env*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+.tmp/
+
+# Qdrant Local Storage
+qdrant_storage/
+*.lock
+.lock
+
+# Conversation Memory
+memory.json
+memory.index
+
+# Local test files
+test_local.*
+temp/
+tmp/
+
+# Cache
+.pytest_cache/
+.cache/
+*.cache
+
+# Logs
+*.log
+logs/
+
+# Node (if applicable)
+node_modules/
+npm-debug.log
+
+# Celery
+celerybeat-schedule
+dump.rdb
+
+# Database files (if using local SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Misc
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.mypy_cache/
+.dmypy.json
+dmypy.json

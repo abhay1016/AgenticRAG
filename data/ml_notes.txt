@@ -1,0 +1,15 @@
+Machine Learning is a branch of Artificial Intelligence that enables systems to learn from data without explicit programming.
+
+Supervised learning uses labeled datasets to train models. Examples include classification and regression tasks.
+
+Unsupervised learning finds hidden patterns in data without labels. Clustering is a common unsupervised technique.
+
+Deep Learning is a subset of machine learning that uses neural networks with multiple hidden layers.
+
+Popular machine learning libraries in Python include Scikit-learn, TensorFlow, and PyTorch.
+
+Model evaluation metrics include accuracy, precision, recall, and F1-score.
+
+Overfitting occurs when a model performs well on training data but poorly on unseen data.
+
+Feature engineering is the process of selecting and transforming variables for machine learning models.

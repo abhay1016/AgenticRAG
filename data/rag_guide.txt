@@ -1,0 +1,19 @@
+Retrieval-Augmented Generation (RAG) combines information retrieval with large language models.
+
+RAG systems first retrieve relevant information from documents before generating responses.
+
+Embeddings convert text into numerical vectors that capture semantic meaning.
+
+Vector databases like FAISS and ChromaDB enable efficient similarity search over embeddings.
+
+Chunking divides large documents into smaller pieces for better retrieval performance.
+
+Semantic search retrieves information based on meaning rather than exact keyword matching.
+
+RAG helps reduce hallucinations in AI systems by grounding responses in retrieved knowledge.
+
+Enterprise AI assistants often use RAG pipelines to answer questions from company documents.
+
+Metadata helps track the source document of retrieved chunks.
+
+Hybrid search combines semantic retrieval with keyword-based retrieval for improved accuracy.

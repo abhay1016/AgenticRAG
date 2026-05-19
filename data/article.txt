@@ -1,0 +1,10 @@
+Artificial Intelligence (AI) is transforming industries across the world.
+Machine learning is a subset of AI that allows systems to learn from data.
+Deep learning uses neural networks for advanced pattern recognition.
+
+Python is one of the most popular programming languages for AI development.
+Libraries like TensorFlow and PyTorch are widely used.
+
+RAG systems combine retrieval and generation to improve AI responses.
+Embeddings help AI understand semantic meaning.
+Vector databases like FAISS enable efficient similarity search.
